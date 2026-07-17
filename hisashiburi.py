@@ -1,0 +1,20 @@
+import matplotlib.pyplot as plt
+days=['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday']
+score=[88, 92, 85, 90, 95]
+plt.plot(days, score)
+plt.title('Scores Over the Week')
+plt.xlabel('Days of the Week')
+plt.ylabel('Scores')
+plt.show()
+plt.plot(days,score, marker='o', linestyle="dashed",linewidth=2 ,color='green', markersize=8)
+plt.title('Scores Over the Week')
+plt.xlabel('Days of the Week')
+plt.ylabel('Scores')
+plt.ylim(0, 100)
+plt.show()
+plt.bar(days, score, color='red')
+plt.title('Scores Over the Week')
+plt.xlabel('Days of the Week')
+plt.ylabel('Scores')
+plt.ylim(0, 100)
+plt.show()
